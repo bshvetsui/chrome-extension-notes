@@ -1,0 +1,220 @@
+.app {
+  width: 380px;
+  min-height: 520px;
+  padding: 16px;
+  background: linear-gradient(145deg, #25293c, #1c1f2b);
+}
+
+.app__header {
+  margin-bottom: 12px;
+}
+
+.app__header h1 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.app__subtitle {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #a9b1d6;
+}
+
+.note-editor {
+  background: #2f344b;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 14px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.note-editor input,
+.note-editor textarea {
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 8px;
+  font-size: 14px;
+  background: #1f2332;
+  color: #fff;
+}
+
+.note-editor textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+.note-editor__controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.color-picker {
+  display: flex;
+  gap: 8px;
+}
+
+.color-picker__dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+
+.color-picker__dot--active {
+  border-color: #ffffff;
+}
+
+.note-editor__actions {
+  display: flex;
+  gap: 10px;
+}
+
+.note-editor__actions button {
+  flex: 1;
+  border: none;
+  border-radius: 8px;
+  padding: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.note-editor__actions button[type='submit'] {
+  background: #ffbf69;
+  color: #1a1b27;
+}
+
+.note-editor__actions button[type='button'] {
+  background: #3a3f58;
+  color: #f5f5f5;
+}
+
+.notes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.note-card {
+  border-radius: 10px;
+  padding: 12px;
+  color: #1f1f1f;
+  background: #fff4d6;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.note-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.note-card__title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.note-card__content {
+  margin: 0 0 10px;
+  font-size: 14px;
+  white-space: pre-wrap;
+}
+
+.note-card__meta {
+  font-size: 12px;
+  color: #363636;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.note-card__actions {
+  display: flex;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.note-card__actions button {
+  flex: 1;
+  padding: 6px 8px;
+  font-size: 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.note-card__actions button:nth-child(1) {
+  background: rgba(26, 27, 39, 0.8);
+  color: #fff;
+}
+
+.note-card__actions button:nth-child(2) {
+  background: rgba(255, 190, 105, 0.9);
+  color: #1f1f1f;
+}
+
+.note-card__actions button:nth-child(3) {
+  background: rgba(255, 89, 94, 0.85);
+  color: #fff5f5;
+}
+
+.search-bar {
+  margin-bottom: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.search-bar input {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 10px;
+  background: #2f344b;
+  color: #fff;
+  font-size: 14px;
+}
+
+.search-bar__filters {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.search-bar__toggle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #a9b1d6;
+}
+
+.filter-colors {
+  display: flex;
+  gap: 6px;
+}
+
+.filter-colors button {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  background: transparent;
+  cursor: pointer;
+}
+
+.filter-colors button.filter-colors__active {
+  border-color: #ffffff;
+}
+
+.empty-state {
+  text-align: center;
+  color: #8c92b3;
+  padding: 20px 0;
+  font-size: 14px;
+}
