@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import NoteItem from './NoteItem';
 
 const NoteList = ({ notes, onDelete, onPin, onEdit }) => {
