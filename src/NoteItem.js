@@ -1,4 +1,4 @@
-﻿import React from 'react';
+﻿﻿import React from 'react';
 import moment from 'moment';
 
 const NoteItem = ({ note, onDelete, onPin, onEdit }) => {
